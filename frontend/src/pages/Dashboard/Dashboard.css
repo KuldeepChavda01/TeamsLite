@@ -1,0 +1,207 @@
+/********** DASHBOARD LAYOUT **********/
+.dashboard {
+    padding: 10px;
+}
+
+
+/********** HEADER **********/
+.title {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: var(--color-muted);
+    margin-bottom: 20px;
+}
+
+
+/********** CARDS SECTION **********/
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: var(--color-surface);
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    transition: 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.card p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.card h3 {
+    margin: 6px 0 0;
+    font-size: 20px;
+    color: var(--color-text);
+}
+
+
+/********** TABLE CONTAINER **********/
+.table-container {
+    background: var(--color-surface);
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    overflow-x: auto;
+    /* Adds scroll if table gets too squished */
+}
+
+
+/********** TABLE HEADER **********/
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.create-btn {
+    background: var(--color-accent);
+    color: var(--color-text);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.create-btn:hover {
+    background: #78909c;
+}
+
+
+/********** FIXED TABLE STYLES **********/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    /* Stops columns from shifting randomly */
+}
+
+th,
+td {
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-size: 14px;
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* Keeps long titles from breaking the layout */
+    white-space: nowrap;
+}
+
+th {
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+/* Adjust column percentages to fill space */
+th:nth-child(1),
+td:nth-child(1) {
+    width: 30%;
+}
+
+/* Task */
+th:nth-child(2),
+td:nth-child(2) {
+    width: 15%;
+}
+
+/* Status */
+th:nth-child(3),
+td:nth-child(3) {
+    width: 20%;
+}
+
+/* Assigned To */
+
+/* The Quick Edit column (last child) aligned to the right to kill white space */
+th:last-child,
+td:last-child {
+    width: 150px;
+    text-align: right;
+}
+
+
+/***** STATUS BADGES *****/
+.status {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.in-progress {
+    background: #3f3a1f;
+    color: #facc15;
+}
+
+.todo {
+    background: #3a3a3a;
+    color: #9ca3af;
+}
+
+.done {
+    background: #1f3a2b;
+    color: #34d399;
+}
+
+
+/***** QUICK EDIT SELECT *****/
+.status-select {
+    background: #2a2a2a;
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+    width: 120px;
+    /* Consistent width for the dropdown[cite: 5] */
+    transition: border-color 0.2s;
+}
+
+.status-select:focus {
+    border-color: var(--color-accent);
+}
+
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: var(--color-muted);
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    table {
+        table-layout: auto;
+    }
+}

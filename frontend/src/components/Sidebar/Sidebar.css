@@ -1,0 +1,50 @@
+/********** SIDEBAR **********/
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: var(--color-surface);
+    border-right: 1px solid var(--color-border);
+    padding: 20px;
+}
+
+
+/***** LOGO *****/
+.logo {
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-accent);
+}
+
+
+/***** MENU *****/
+.menu li {
+    padding: 0;
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+
+/***** LINK *****/
+.menu-link {
+    display: block;
+    padding: 10px 12px;
+    width: 100%;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+
+/***** HOVER *****/
+.menu-link:hover {
+    background: var(--color-hover);
+}
+
+
+/***** ACTIVE *****/
+.menu li.active .menu-link {
+    background: var(--color-hover);
+    color: var(--color-muted);
+    font-weight: 500;
+}

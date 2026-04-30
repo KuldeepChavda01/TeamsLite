@@ -1,0 +1,254 @@
+.teams-page {
+    padding: 10px;
+}
+
+/* HEADER */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* TABLE BASE */
+.teams-page table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.teams-page th,
+.teams-page td {
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--color-border);
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* COLUMN WIDTHS (UPDATED for new structure) */
+.teams-page th:nth-child(1) {
+    width: 20%;
+}
+
+.teams-page th:nth-child(2) {
+    width: 25%;
+}
+
+.teams-page th:nth-child(3) {
+    width: 25%;
+}
+
+.teams-page th:nth-child(4) {
+    width: 15%;
+}
+
+.teams-page th:nth-child(5) {
+    width: 15%;
+}
+
+/* TEAM NAME */
+.team-name {
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+/* ACTION BUTTON */
+.edit-link {
+    background: none;
+    border: 1px solid var(--color-border);
+    color: var(--color-accent);
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.edit-link:hover {
+    background: var(--color-border);
+}
+
+/* BUTTON (CREATE / CLOSE) */
+.create-btn {
+    background: var(--color-accent);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.create-btn:hover {
+    opacity: 0.9;
+}
+
+/* NO DATA */
+.no-data {
+    text-align: center;
+    color: var(--color-muted);
+    padding: 20px;
+}
+
+/***** TEAM MODAL *****/
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: #121212;
+    width: 100%;
+    max-width: 480px;
+    max-height: 85vh;
+    border-radius: 24px;
+    border: 1px solid #2a2a2a;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: #181818;
+    padding: 30px 24px 20px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.modal-header h2 {
+    margin: 4px 0 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+.modal-body {
+    padding: 24px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    background: #1a1a1a;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1px solid #2a2a2a;
+}
+
+.info-label {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #666;
+    letter-spacing: 1.2px;
+    font-weight: 600;
+}
+
+.info-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: #eee;
+    margin-top: 2px;
+}
+
+.section-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    display: block;
+    font-weight: 800;
+}
+
+.manager-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: linear-gradient(145deg, #1e1e2e, #161625);
+    padding: 18px;
+    border-radius: 16px;
+    border: 1px solid #2d2d44;
+    margin-bottom: 30px;
+}
+
+.manager-avatar {
+    width: 48px;
+    height: 48px;
+    background: var(--color-accent);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.member-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #222;
+    transition: all 0.2s ease;
+}
+
+.member-row:hover {
+    border-color: #444;
+    transform: translateY(-2px);
+    background: #222;
+}
+
+.member-init {
+    width: 32px;
+    height: 32px;
+    background: #333;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #aaa;
+}
+
+.modal-footer {
+    padding: 20px 24px;
+    background: #121212;
+}
+
+.close-btn {
+    width: 100%;
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.close-btn:hover {
+    transform: scale(0.98);
+    opacity: 0.9;
+}

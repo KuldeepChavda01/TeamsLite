@@ -1,0 +1,17 @@
+/********** TASK PAGE **********/
+.tasks {
+    padding: 10px;
+}
+
+
+/***** HEADER *****/
+.tasks-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.tasks-header h2 {
+    color: var(--color-text);
+}

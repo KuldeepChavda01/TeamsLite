@@ -1,0 +1,21 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: sans-serif;
+}
+
+:root {
+  --color-bg: #1e1e1e;
+  --color-surface: #222222;
+  --color-border: #3a3a3a;
+  --color-text: #e5e5e5;
+  --color-muted: #9ca3af;
+  --color-accent: #607d8b;
+  --color-hover: #3a444b;
+}
